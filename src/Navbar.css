@@ -1,0 +1,12 @@
+#nav{
+    background-color:aqua;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+#nav-links{
+    margin-left: 20px;
+    list-style-type: none;
+    display:flex;
+    gap:20px;
+}
